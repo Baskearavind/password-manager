@@ -1,3 +1,14 @@
+git clone https://github.com/Baskearavind/password-manager.git
+
+cd password-manager
+
+pip install -r requirements.txt
+
+python main.py
+
+
+
+
 # 🔐 Password Manager (Python + Tkinter + SQLite)
 
 A secure and modern desktop **Password Manager** built using:
@@ -37,4 +48,5 @@ This project allows you to store, view, edit, and delete encrypted passwords wit
 ---
 
 ## 📁 Project Structure
+
 
