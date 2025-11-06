@@ -1,0 +1,25 @@
+/* Optional CSS-like styling hints for ttkbootstrap overrides */
+
+.root {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Style for buttons */
+.btn-primary {
+    padding: 8px 18px;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+/* Table headers */
+.table thead th {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Input fields */
+.form-input {
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 14px;
+}
